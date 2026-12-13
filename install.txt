@@ -1,0 +1,4 @@
+charset,UTF-8
+type,ghost
+name,隠された秘密 / Kakusareta himitsu
+directory,I-am-me．
