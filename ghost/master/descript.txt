@@ -1,0 +1,16 @@
+charset,UTF-8
+
+name,隠された秘密 / Kakusareta himitsu
+type,ghost
+
+sakura.name,
+
+sstp.allowunspecifiedsend,1
+
+icon,icon.ico
+
+shiori,yaya.dll
+
+craftman,apr1cot-g0ld4
+craftmanw,apr1cot-g0ld4
+craftmanurl,https://x.com/apr1cot_g0ld4
